@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Гід по Карпатах</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<header id="top"><h1>Туристичні маршрути Карпат</h1>
+  <button id="menu" aria-controls="nav" aria-expanded="false" type="button">☰ Меню</button>
+  <nav id="nav" aria-label="Навігація"><a href="#top">Головна</a><a href="#routes">Маршрути</a><a href="#equipment">Спорядження</a></nav>
+  <button id="theme">Змінити тему</button></header>
+<main>
+  <img class="hero" src="mountains.svg" width="800" height="240" alt="Ілюстрація гірських вершин Карпат">
+  <h2>Популярні маршрути</h2>
+  <label>Складність: <select id="filter">
+    <option value="all">Усі</option>
+    <option value="середня">Середня</option>
+    <option value="висока">Висока</option>
+  </select></label>
+  <div id="routes" class="routes"></div>
+  <h2>Необхідне спорядження</h2>
+  <ul id="equipment"><li>Рюкзак</li><li>Трекінгове взуття</li>
+    <li>Вода та їжа</li><li>Аптечка</li><li>Карта та компас</li></ul>
+  <form id="form"><input id="item" aria-label="Нове спорядження" placeholder="Нове спорядження" required>
+    <button>Додати</button></form>
+</main>
+<footer>Гід по Карпатах | 2026</footer>
+</body>
+</html>
